@@ -2,7 +2,7 @@
 namespace VIVOMEDIA\FontAwesome\Icon\DataSource;
 
 use Composer\Semver\Comparator;
-use Neos\ContentRepository\Domain\Model\NodeInterface;
+use Neos\ContentRepository\Core\Projection\ContentGraph\Node;
 use Neos\Flow\Annotations as Flow;
 use Neos\Neos\Service\DataSource\AbstractDataSource;
 use Symfony\Component\Yaml\Yaml;
@@ -33,7 +33,7 @@ class FontAwesomeIconsDataSource extends AbstractDataSource
      */
     protected $configuration;
 
-    public function getData(?NodeInterface $node = null, array $arguments = [])
+    public function getData(?Node $node = null, array $arguments = [])
     {
         $installedVersion = $this->configuration['version'] ?? '5.0.0';
         $licence = in_array($this->configuration['licence'], ['free','pro'], true) ? $this->configuration['licence'] : 'free';

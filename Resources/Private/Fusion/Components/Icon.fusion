@@ -26,17 +26,17 @@ prototype(VIVOMEDIA.FontAwesome.Icon:IconWrapper) < prototype(Neos.Fusion:Compon
 		hasBorder = ${this.hasBorder}
 	}
 
-	class = Neos.Fusion:RawArray
+	class = Neos.Fusion:DataStructure
 
 	class.@process.addStack = ${Array.push(value, isStack ? 'fa-stack' : '')}
 	class.@process.addBorder = ${Array.push(value, hasBorder ? 'fa-border' : '')}
 	class.@process.addSize = ${Array.push(value, size ? 'fa-' + size : '')}
 
-	style = Neos.Fusion:RawArray {
+	style = Neos.Fusion:DataStructure {
 		fixLineHeight = Neos.Fusion:Value {
 			value = 'line-height: 2em'
 			@if.isStack = ${isStack}
-			@if.isInBackend = ${documentNode.context.inBackend}
+			@if.isInBackend = ${renderingMode.isEdit}
 		}
 	}
 
@@ -58,7 +58,7 @@ prototype(VIVOMEDIA.FontAwesome.Icon:IconLayer) < prototype(Neos.Fusion:Componen
 		isInversed = ${this.isInversed}
 	}
 
-	class = Neos.Fusion:RawArray {
+	class = Neos.Fusion:DataStructure {
 		icon = ${icon}
 		size = ${size ? 'fa-' + size : ''}
 		inverse = ${isInversed ? 'fa-inverse' : ''}

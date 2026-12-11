@@ -7,7 +7,7 @@ prototype(VIVOMEDIA.FontAwesome.Icon:Icon) < prototype(Neos.Neos:ContentComponen
 	hasBorder = ${q(node).property('hasBorder')}
 	backgroundIcon = ${q(node).property('backgroundIcon')}
 
-	class = Neos.Fusion:RawArray
+	class = Neos.Fusion:DataStructure
 
 	renderer = Neos.Fusion:Case {
 		stacked {

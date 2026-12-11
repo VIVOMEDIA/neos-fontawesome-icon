@@ -2,7 +2,7 @@ VIVOMEDIA:
   FontAwesome:
     Icon:
       licence: free #pro
-      version: 5.12.1
+      version: 6.5.2
       styles: # enable or disable styles
         solid: true
         light: true

@@ -4,8 +4,8 @@
     "description": "Neos CMS Components and NodeType for FontAwesome-Icons",
     "license": "MIT",
     "require": {
-        "neos/neos": "^5.2|^6.0|^7.0|^8.0",
-        "composer/semver": "^1.4.0|^3.2.0"
+        "neos/neos": "^9.0",
+        "composer/semver": "^3.6.0"
     },
     "autoload": {
         "psr-4": {
@@ -99,7 +99,12 @@
             "Neos.Flow-20201207104500",
             "Neos.Neos-20220318111600",
             "Neos.Flow-20220318174300",
-            "Neos.Fusion-20220326120900"
+            "Neos.Fusion-20220326120900",
+            "Neos.Neos-20230801154834",
+            "Neos.Workspace.Ui-20240603134000",
+            "Neos.Neos-20251005080230",
+            "Neos.Fusion-20251006080506",
+            "Neos.Neos-20251109115127"
         ]
     }
 }

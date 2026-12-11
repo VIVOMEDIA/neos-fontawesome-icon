@@ -5,9 +5,9 @@
 [![License](https://poser.pugx.org/vivomedia/neos-fontawesome-icon/license)](https://packagist.org/packages/vivomedia/neos-fontawesome-icon)
 [![Maintainability](https://api.codeclimate.com/v1/badges/86bbd4bb9f4ebfe34241/maintainability)](https://codeclimate.com/github/VIVOMEDIA/neos-fontawesome-icon/maintainability)
 
-FontAwesome Metadata Version: **5.15.5**
+FontAwesome Metadata Version: **6.7.2**
 
-Supported FontAwesome Version by Neos: **5.15.3**
+Supported FontAwesome Version by Neos: **6.5.2**
 
 Plugin to add FontAwesome icon selector to your nodetypes. It also provides a default FontAwesome icon nodetype.
 
@@ -30,7 +30,7 @@ VIVOMEDIA:
   FontAwesome:
     Icon:
       licence: free #pro
-      version: 5.12.1
+      version: 6.7.2
 ``` 
 
 ### Disable Icon Groups
